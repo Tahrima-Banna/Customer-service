@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1001,
+    "title": "Login Issues",
+    "description": "Customer is unable to log in to their account. They've tried resetting their password multiple times but still can't access it.",
+    "customer": "Alice Johnson",
+    "priority": "High PRIORITY",
+    "status": "Open",
+    "createdAt": "20/09/2025"
+  },
+  {
+    "id":1002,
+    "title": "Payment Failure",
+    "description": "Customer attempted to pay using their credit card, but the transaction keeps failing despite multiple attempts.",
+    "customer": "Michael Smith",
+    "priority": "Critical PRIORITY",
+    "status": "In Progress",
+    "createdAt": "19/09/2025"
+  },
+  {
+    "id":1003,
+    "title": "Slow Website",
+    "description": "Customer reported that the website takes over a minute to load pages, especially when using Chrome browser.",
+    "customer": "Emma Davis",
+    "priority": "Medium PRIORITY",
+    "status": "Open",
+    "createdAt": "18/09/2025"
+  },
+  {
+    "id": 1004,
+    "title": "Password Reset Error",
+    "description": "Customer tried using the 'Forgot Password' option, but they never received the reset email after several attempts.",
+    "customer": "John Carter",
+    "priority": "High PRIORITY",
+    "status": "In Progress",
+    "createdAt": "15/09/2025"
+  },
+  {
+    "id":1005,
+    "title": "Missing Confirmation",
+    "description": "Customer booked a ticket successfully, but the confirmation email was never delivered to their inbox or spam folder.",
+    "customer": "Sophia Martinez",
+    "priority": "High PRIORITY",
+    "status": "Open",
+    "createdAt": "14/09/2025"
+  },
+  {
+    "id":1006,
+    "title": "Refund Request",
+    "description": "Customer canceled their booking last week and requested a refund, but the amount has not been credited back yet.",
+    "customer": "David Wilson",
+    "priority": "Medium PRIORITY",
+    "status": "In Progress",
+    "createdAt": "13/09/2025"
+  },
+  {
+    "id":1007,
+    "title": "Seat Selection Error",
+    "description": "Customer is unable to select preferred seats while booking. The seat map does not load properly.",
+    "customer": "Isabella Brown",
+    "priority": "High PRIORITY",
+    "status": "In Progress",
+    "createdAt": "12/09/2025"
+  },
+  {
+    "id":1008,
+    "title": "Duplicate Booking",
+    "description": "Customer accidentally got charged twice for the same booking. Both tickets are identical and need correction.",
+    "customer": "Ethan White",
+    "priority": "Critical PRIORITY",
+    "status": "Open",
+    "createdAt": "11/09/2025"
+  },
+  {
+    "id":1009,
+    "title": "App Crash",
+    "description": "Customer reported that the mobile app crashes every time they try to search for available tickets.",
+    "customer": "Olivia Taylor",
+    "priority": "High PRIORITY",
+    "status": "In Progress",
+    "createdAt": "10/09/2025"
+  },
+  {
+    "id":1010,
+    "title": "Promo Code Issue",
+    "description": "Customer entered a valid promo code during checkout, but the discount was not applied to the final price.",
+    "customer": "James Anderson",
+    "priority": "Medium PRIORITY",
+    "status": "Open",
+    "createdAt": "09/09/2025"
+  },
+  {
+    "id":1011,
+    "title": "Invalid Ticket",
+    "description": "Customer's ticket barcode was not scanning at the event gate, causing delays in their entry.",
+    "customer": "Mia Thomas",
+    "priority": "Critical PRIORITY",
+    "status": "Open",
+    "createdAt": "08/09/2025"
+  },
+  {
+    "id": 1012,
+    "title": "Email Delay",
+    "description": "Customer received their booking confirmation email several hours after completing the payment.",
+    "customer": "William Garcia",
+    "priority": "Low PRIORITY",
+    "status": "Open",
+    "createdAt": "07/09/2025"
+  },
+  {
+    "id":1013,
+    "title": "Responsive Issue",
+    "description": "Customer reported that the ticket booking page looks broken and is not mobile-friendly.",
+    "customer": "Charlotte Martinez",
+    "priority": "Medium PRIORITY",
+    "status": "Open",
+    "createdAt": "06/09/2025"
+  },
+  {
+    "id": 1014,
+    "title": "Account Locked",
+    "description": "Customer’s account was locked automatically after several failed login attempts, and they cannot regain access.",
+    "customer": "Benjamin Lee",
+    "priority": "High PRIORITY",
+    "status": "In Progress",
+    "createdAt": "05/09/2025"
+  },
+  {
+    "id": 1015,
+    "title": "Price Mismatch",
+    "description": "Customer noticed that the ticket price shown on the event page is different from the final checkout price.",
+    "customer": "Amelia Clark",
+    "priority": "High PRIORITY",
+    "status": "Open",
+    "createdAt": "04/09/2025"
+  }
+]
